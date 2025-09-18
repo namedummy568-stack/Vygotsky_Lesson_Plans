@@ -27,3 +27,6 @@
 ## Assessment:
 - **Formative:** Observe group discussions and role-playing activities. Provide immediate feedback.
 - **Summative:** Students write a short reflection (1 paragraph) explaining how they would apply the concept of ZPD in their own learning or in helping someone else learn a new skill.
+
+## Note:
+This lesson plan is a draft and subject to further review and refinement.
